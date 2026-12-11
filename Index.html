@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+
+  <title>AMIRI — Boutique en ligne</title>
+  <meta name="description" content="Découvrez la boutique AMIRI et ses collections.">
+
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="assets/logo.png">
+  <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+  <header class="header">
+    <a href="#" class="logo">
+      <img src="assets/logo.png" alt="AMIRI" class="logo-image">
+      <span>AMIRI</span>
+    </a>
+
+    <nav class="navigation">
+      <a href="#accueil" data-fr="Accueil" data-ht="Akèy">Accueil</a>
+      <a href="#boutique" data-fr="Boutique" data-ht="Boutik">Boutique</a>
+      <a href="#categories" data-fr="Catégories" data-ht="Kategori">Catégories</a>
+      <a href="#contact" data-fr="Contact" data-ht="Kontak">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <button id="languageButton" type="button">FR / HT</button>
+      <button id="accountButton" type="button">Compte</button>
+      <button id="cartButton" type="button">
+        Panier <span id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero" id="accueil">
+      <div class="hero-content">
+        <p class="eyebrow">BIENVENUE CHEZ AMIRI</p>
+
+        <h1>
+          L'élégance dans
+          <span>chaque détail.</span>
+        </h1>
+
+        <p class="hero-description">
+          Découvrez une sélection de produits pensée pour vous.
+          Une expérience shopping simple et élégante.
+        </p>
+
+        <a href="#boutique" class="primary-button">
+          Découvrir la boutique
+        </a>
+      </div>
+
+      <div class="hero-decoration">
+        <div class="hero-symbol">A</div>
+      </div>
+    </section>
+
+    <section class="categories section" id="categories">
+      <div class="section-heading">
+        <p class="eyebrow">EXPLORER</p>
+        <h2>Nos catégories</h2>
+      </div>
+
+      <div class="category-grid" id="categoryList">
+        <p class="loading-message">Chargement des catégories...</p>
+      </div>
+    </section>
+
+    <section class="products section" id="boutique">
+      <div class="section-heading">
+        <p class="eyebrow">NOTRE SÉLECTION</p>
+        <h2>Nos produits</h2>
+        <p>Découvrez les articles disponibles dans notre boutique.</p>
+      </div>
+
+      <div class="shop-tools">
+        <input
+          type="search"
+          id="productSearch"
+          placeholder="Rechercher un produit..."
+          aria-label="Rechercher un produit"
+        >
+
+        <select id="categoryFilter" aria-label="Filtrer par catégorie">
+          <option value="">Toutes les catégories</option>
+        </select>
+      </div>
+
+      <div class="product-grid" id="productList">
+        <p class="loading-message">Les produits seront bientôt disponibles.</p>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="section-heading">
+        <p class="eyebrow">RESTONS EN CONTACT</p>
+        <h2>Besoin d'aide ?</h2>
+        <p>Notre équipe est disponible pour vous accompagner.</p>
+      </div>
+
+      <a href="#" id="contactButton" class="primary-button">
+        Nous contacter
+      </a>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <a href="#" class="footer-logo">AMIRI</a>
+    <p>© <span id="currentYear"></span> AMIRI. Tous droits réservés.</p>
+    <p>Élégance. Qualité. Confiance.</p>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+
+</body>
+</html>
